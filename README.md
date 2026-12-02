@@ -1,6 +1,6 @@
 # SCEPS: Slot-complete evidence path search for hazardous waste knowledge graph question answering
 
-SCEPS is a knowledge graph question answering framework for hazardous-waste safety information. It searches a Neo4j knowledge graph, checks whether the retrieved evidence covers the required information slots, and abstains when the evidence is insufficient. With Qwen3-Max, SCEPS achieved 89.75% single-hop accuracy, 44.00% multi-hop accuracy, and a 5.33% hallucination rate in the experiments reported in the accompanying manuscript.
+SCEPS is a knowledge graph question answering framework for hazardous-waste safety information. It searches a Neo4j knowledge graph, checks whether the retrieved evidence jointly covers the required information slots, and abstains when the evidence is insufficient. With DeepSeek-V4.1-Flash as the backbone, SCEPS achieved 90.17% single-hop accuracy, 60.89% multi-hop accuracy, and a 4.89% hallucination rate on unanswerable questions (mean of three runs) in the experiments reported in the accompanying paper.
 
 ## Repository structure
 
